@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashmir Lion Club Bike Rental | Ride Kashmir. Feel Freedom.</title>
+    <meta name="description" content="Premium bike rental service in Srinagar. Rent Royal Enfields and Himalayan bikes for your Kashmir adventure.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Config for Brand Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#05080a',
+                            surface: '#0f141a',
+                            accent: '#00d2ff', // Cyan Glow
+                            secondary: '#005f73'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to bottom, rgba(5,8,10,0.3), rgba(5,8,10,1))",
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-brand-dark text-gray-100 font-sans selection:bg-brand-accent selection:text-black overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 py-6 px-6 lg:px-12 border-b border-transparent">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3 group cursor-pointer">
+                <div class="w-10 h-10 bg-brand-accent/10 border border-brand-accent rounded-full flex items-center justify-center group-hover:bg-brand-accent transition-colors duration-300">
+                    <i data-lucide="mountain" class="text-brand-accent group-hover:text-brand-dark w-5 h-5"></i>
+                </div>
+                <span class="text-xl font-display font-black tracking-tighter uppercase">Kashmir <span class="text-brand-accent drop-shadow-glow">Lion</span></span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8 text-sm font-bold tracking-widest uppercase">
+                <a href="#home" class="nav-link text-white/70 hover:text-brand-accent transition-colors">Home</a>
+                <a href="#about" class="nav-link text-white/70 hover:text-brand-accent transition-colors">About</a>
+                <a href="#bikes" class="nav-link text-white/70 hover:text-brand-accent transition-colors">Fleet</a>
+                <a href="#tours" class="nav-link text-white/70 hover:text-brand-accent transition-colors">Tours</a>
+                <a href="#contact" class="nav-link text-white/70 hover:text-brand-accent transition-colors">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white hover:text-brand-accent transition-colors">
+                <i data-lucide="menu" class="w-8 h-8"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="absolute top-full left-0 w-full bg-brand-surface border-b border-white/10 p-6 hidden flex-col gap-4 shadow-2xl">
+            <a href="#home" class="text-lg font-bold hover:text-brand-accent">Home</a>
+            <a href="#about" class="text-lg font-bold hover:text-brand-accent">About</a>
+            <a href="#bikes" class="text-lg font-bold hover:text-brand-accent">Fleet</a>
+            <a href="#tours" class="text-lg font-bold hover:text-brand-accent">Tours</a>
+            <a href="#contact" class="text-lg font-bold hover:text-brand-accent">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+        <!-- Parallax Background Image -->
+        <div class="parallax-bg absolute inset-0 z-0 bg-cover bg-center" 
+             style="background-image: url('https://images.unsplash.com/photo-1623146438096-7496587c6999?q=80&w=2070&auto=format&fit=crop');">
+        </div>
+        <div class="absolute inset-0 bg-hero-pattern z-0"></div>
+
+        <div class="relative z-10 text-center px-4 max-w-5xl pt-20">
+            <span class="inline-block py-1 px-3 border border-brand-accent/30 rounded-full bg-brand-accent/10 text-brand-accent text-xs font-bold tracking-[0.2em] uppercase mb-6 fade-in-up delay-100">
+                Premium Adventure Rentals
+            </span>
+            <h1 class="text-5xl md:text-8xl font-display font-black mb-6 tracking-tight leading-none text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-400 fade-in-up delay-200">
+                KASHMIR <br/><span class="text-stroke-accent">LION CLUB</span>
+            </h1>
+            <p class="text-xl md:text-2xl font-light mb-10 text-gray-300 tracking-wide fade-in-up delay-300">
+                Ride Kashmir. Feel Freedom.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in-up delay-400">
+                <a href="#bikes" class="group relative px-8 py-4 bg-brand-accent text-brand-dark font-bold rounded-full overflow-hidden transition-all hover:scale-105 shadow-[0_0_30px_rgba(0,210,255,0.3)]">
+                    <span class="relative z-10">Explore Bikes</span>
+                    <div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+                </a>
+                <a href="https://wa.me/919999999999" target="_blank" class="px-8 py-4 border border-white/20 hover:border-brand-accent hover:text-brand-accent flex items-center gap-3 font-bold rounded-full transition-all hover:bg-white/5">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Book on WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 animate-bounce">
+            <a href="#about" class="text-white/30 hover:text-brand-accent transition-colors">
+                <i data-lucide="chevrons-down" class="w-8 h-8"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 lg:px-12 bg-brand-dark relative overflow-hidden reveal">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-brand-accent/5 blur-[100px] pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-2 block">Who We Are</span>
+                <h2 class="text-4xl md:text-5xl font-display font-bold mb-8 leading-tight">The Spirit of <br/> Adventure</h2>
+                <div class="space-y-6 text-gray-400 text-lg leading-relaxed">
+                    <p>
+                        Located in the heart of Srinagar, <strong class="text-white">Kashmir Lion Club</strong> is your gateway to the majestic Himalayas. We don't just rent bikes; we curate experiences.
+                    </p>
+                    <p>
+                        With a meticulously maintained fleet of Royal Enfields and adventure tourers, we ensure every mile of your journey—from the Dal Lake to the highest passes of Ladakh—is safe, comfortable, and unforgettable.
+                    </p>
+                    <ul class="grid grid-cols-2 gap-4 mt-8">
+                        <li class="flex items-center gap-2 text-white font-semibold">
+                            <i data-lucide="check-circle" class="text-brand-accent w-5 h-5"></i> Verified Fleet
+                        </li>
+                        <li class="flex items-center gap-2 text-white font-semibold">
+                            <i data-lucide="check-circle" class="text-brand-accent w-5 h-5"></i> Local Experts
+                        </li>
+                        <li class="flex items-center gap-2 text-white font-semibold">
+                            <i data-lucide="check-circle" class="text-brand-accent w-5 h-5"></i> Roadside Assist
+                        </li>
+                        <li class="flex items-center gap-2 text-white font-semibold">
+                            <i data-lucide="check-circle" class="text-brand-accent w-5 h-5"></i> Best Rates
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="relative group">
+                <div class="absolute inset-0 bg-brand-accent/20 blur-2xl group-hover:bg-brand-accent/30 transition-all duration-700 rounded-2xl"></div>
+                <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=2070&auto=format&fit=crop" 
+                     alt="Biker on mountain road" 
+                     class="relative z-10 rounded-2xl shadow-2xl border border-white/10 transform group-hover:-translate-y-2 transition-transform duration-500 w-full object-cover aspect-[4/3]">
+                <div class="absolute -bottom-6 -left-6 z-20 bg-brand-surface p-6 rounded-xl border border-brand-accent/20 shadow-xl hidden md:block">
+                    <p class="text-brand-accent font-black text-4xl">5K+</p>
+                    <p class="text-sm text-gray-400 uppercase tracking-wider">Happy Riders</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bike Fleet Section -->
+    <section id="bikes" class="py-24 bg-brand-surface relative reveal">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <span class="text-brand-accent font-bold tracking-widest uppercase text-sm">Our Fleet</span>
+                <h2 class="text-4xl font-display font-bold mt-2 mb-4 uppercase">Choose Your <span class="text-brand-accent">Machine</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Premium machines maintained to perfection for the rugged Kashmiri terrain.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Bike Card 1 -->
+                <div class="bike-card bg-brand-dark border border-white/5 rounded-3xl p-4 transition-all duration-300 hover:border-brand-accent/50 hover:shadow-[0_0_20px_rgba(0,210,255,0.15)] group">
+                    <div class="aspect-square mb-6 overflow-hidden rounded-2xl bg-gray-900 relative">
+                        <img src="https://images.unsplash.com/photo-1596708605807-6c23a49e6d0a?q=80&w=1000&auto=format&fit=crop" alt="Royal Enfield" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-3 right-3 bg-brand-accent text-brand-dark text-xs font-bold px-2 py-1 rounded">POPULAR</div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">RE Classic 350</h3>
+                    <div class="flex justify-between items-end mb-4">
+                        <p class="text-gray-400 text-sm">The Himalayan Legend</p>
+                        <p class="text-brand-accent font-bold text-lg">₹1500<span class="text-xs text-gray-500 font-normal">/day</span></p>
+                    </div>
+                    <button onclick="openBooking('RE Classic 350')" class="w-full py-3 bg-white/5 hover:bg-brand-accent hover:text-brand-dark font-bold rounded-xl transition-colors border border-white/10">Book Now</button>
+                </div>
+
+                <!-- Bike Card 2 -->
+                <div class="bike-card bg-brand-dark border border-white/5 rounded-3xl p-4 transition-all duration-300 hover:border-brand-accent/50 hover:shadow-[0_0_20px_rgba(0,210,255,0.15)] group">
+                    <div class="aspect-square mb-6 overflow-hidden rounded-2xl bg-gray-900">
+                        <img src="https://images.unsplash.com/photo-1587579177114-f81d856027a0?q=80&w=1000&auto=format&fit=crop" alt="RE Himalayan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">Himalayan 411</h3>
+                    <div class="flex justify-between items-end mb-4">
+                        <p class="text-gray-400 text-sm">Built for Mountains</p>
+                        <p class="text-brand-accent font-bold text-lg">₹2000<span class="text-xs text-gray-500 font-normal">/day</span></p>
+                    </div>
+                    <button onclick="openBooking('Himalayan 411')" class="w-full py-3 bg-white/5 hover:bg-brand-accent hover:text-brand-dark font-bold rounded-xl transition-colors border border-white/10">Book Now</button>
+                </div>
+
+                <!-- Bike Card 3 -->
+                <div class="bike-card bg-brand-dark border border-white/5 rounded-3xl p-4 transition-all duration-300 hover:border-brand-accent/50 hover:shadow-[0_0_20px_rgba(0,210,255,0.15)] group">
+                    <div class="aspect-square mb-6 overflow-hidden rounded-2xl bg-gray-900">
+                        <img src="https://images.unsplash.com/photo-1522008800627-774b75a40738?q=80&w=1000&auto=format&fit=crop" alt="Scooter" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">Activa / Access</h3>
+                    <div class="flex justify-between items-end mb-4">
+                        <p class="text-gray-400 text-sm">City Explorer</p>
+                        <p class="text-brand-accent font-bold text-lg">₹800<span class="text-xs text-gray-500 font-normal">/day</span></p>
+                    </div>
+                    <button onclick="openBooking('Scooter')" class="w-full py-3 bg-white/5 hover:bg-brand-accent hover:text-brand-dark font-bold rounded-xl transition-colors border border-white/10">Book Now</button>
+                </div>
+
+                <!-- Bike Card 4 -->
+                <div class="bike-card bg-brand-dark border border-white/5 rounded-3xl p-4 transition-all duration-300 hover:border-brand-accent/50 hover:shadow-[0_0_20px_rgba(0,210,255,0.15)] group">
+                    <div class="aspect-square mb-6 overflow-hidden rounded-2xl bg-gray-900">
+                        <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c3d?q=80&w=1000&auto=format&fit=crop" alt="Touring Bike" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">Adventure 390</h3>
+                    <div class="flex justify-between items-end mb-4">
+                        <p class="text-gray-400 text-sm">Ultimate Power</p>
+                        <p class="text-brand-accent font-bold text-lg">₹2500<span class="text-xs text-gray-500 font-normal">/day</span></p>
+                    </div>
+                    <button onclick="openBooking('Adventure 390')" class="w-full py-3 bg-white/5 hover:bg-brand-accent hover:text-brand-dark font-bold rounded-xl transition-colors border border-white/10">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages Section -->
+    <section id="tours" class="py-24 px-6 lg:px-12 bg-brand-dark reveal">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-display font-bold mb-12 text-center uppercase">Iconic <span class="text-brand-accent">Routes</span></h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
+                <!-- Sonmarg -->
+                <div class="relative overflow-hidden rounded-3xl h-72 group cursor-pointer border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1566837945700-30057527ade0?q=80&w=2070&auto=format&fit=crop" alt="Sonmarg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex items-end p-8">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-1 text-brand-accent">Sonmarg Gold Valley</h3>
+                            <p class="text-gray-300 text-sm">The Meadow of Gold adventure</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gulmarg -->
+                <div class="relative overflow-hidden rounded-3xl h-72 group cursor-pointer border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1621516990428-115f5c40467c?q=80&w=2070&auto=format&fit=crop" alt="Gulmarg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex items-end p-8">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-1 text-brand-accent">Gulmarg Heights</h3>
+                            <p class="text-gray-300 text-sm">Ride to the world's highest slopes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pahalgam -->
+                <div class="relative overflow-hidden rounded-3xl h-72 group cursor-pointer border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1633519129035-26325997b69c?q=80&w=2070&auto=format&fit=crop" alt="Pahalgam" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex items-end p-8">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-1 text-brand-accent">Pahalgam Valley</h3>
+                            <p class="text-gray-300 text-sm">Valley of Shepherds & Betaab Valley</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Srinagar City -->
+                <div class="relative overflow-hidden rounded-3xl h-72 group cursor-pointer border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1630325150824-3475d6919a27?q=80&w=2070&auto=format&fit=crop" alt="Srinagar" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex items-end p-8">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-1 text-brand-accent">Srinagar City Ride</h3>
+                            <p class="text-gray-300 text-sm">Dal Lake Boulevard & Heritage Tour</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 bg-brand-surface relative reveal">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-display font-bold uppercase">Why <span class="text-brand-accent">Us?</span></h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <!-- Item 1 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto mb-4 border border-brand-accent/30 bg-brand-accent/5 rounded-2xl flex items-center justify-center text-brand-accent group-hover:bg-brand-accent group-hover:text-brand-dark group-hover:shadow-[0_0_15px_rgba(0,210,255,0.5)] transition-all duration-300">
+                        <i data-lucide="shield-check" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="font-bold text-sm uppercase tracking-wider">Safety Gear</h4>
+                </div>
+                <!-- Item 2 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto mb-4 border border-brand-accent/30 bg-brand-accent/5 rounded-2xl flex items-center justify-center text-brand-accent group-hover:bg-brand-accent group-hover:text-brand-dark group-hover:shadow-[0_0_15px_rgba(0,210,255,0.5)] transition-all duration-300">
+                        <i data-lucide="map" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="font-bold text-sm uppercase tracking-wider">Assistance</h4>
+                </div>
+                <!-- Item 3 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto mb-4 border border-brand-accent/30 bg-brand-accent/5 rounded-2xl flex items-center justify-center text-brand-accent group-hover:bg-brand-accent group-hover:text-brand-dark group-hover:shadow-[0_0_15px_rgba(0,210,255,0.5)] transition-all duration-300">
+                        <i data-lucide="smartphone" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="font-bold text-sm uppercase tracking-wider">Easy Booking</h4>
+                </div>
+                <!-- Item 4 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto mb-4 border border-brand-accent/30 bg-brand-accent/5 rounded-2xl flex items-center justify-center text-brand-accent group-hover:bg-brand-accent group-hover:text-brand-dark group-hover:shadow-[0_0_15px_rgba(0,210,255,0.5)] transition-all duration-300">
+                        <i data-lucide="calendar-clock" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="font-bold text-sm uppercase tracking-wider">Flexible Plans</h4>
+                </div>
+                <!-- Item 5 -->
+                <div class="text-center group col-span-2 md:col-span-1">
+                    <div class="w-16 h-16 mx-auto mb-4 border border-brand-accent/30 bg-brand-accent/5 rounded-2xl flex items-center justify-center text-brand-accent group-hover:bg-brand-accent group-hover:text-brand-dark group-hover:shadow-[0_0_15px_rgba(0,210,255,0.5)] transition-all duration-300">
+                        <i data-lucide="headphones" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="font-bold text-sm uppercase tracking-wider">24/7 Support</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 px-6 lg:px-12 bg-brand-dark reveal">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-display font-bold mb-12">Rider's <span class="text-brand-accent">Voice</span></h2>
+            
+            <div class="relative bg-brand-surface p-8 md:p-12 rounded-3xl border border-white/5 shadow-2xl">
+                <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-brand-accent text-brand-dark rounded-full p-2">
+                    <i data-lucide="quote" class="w-6 h-6 fill-current"></i>
+                </div>
+                
+                <div id="testimonial-container" class="transition-opacity duration-500 min-h-[150px] flex flex-col justify-center">
+                    <p class="text-lg md:text-xl italic text-gray-300 mb-8 leading-relaxed font-light">
+                        "The best bike rental experience in Srinagar. The Royal Enfield was in mint condition and handled the Leh-Manali highway like a beast. Highly recommend Kashmir Lion Club!"
+                    </p>
+                    <div class="flex flex-col items-center">
+                        <div class="flex text-brand-accent mb-2">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <h5 class="font-bold text-white">Sameer Khan</h5>
+                        <span class="text-xs text-brand-accent uppercase tracking-wider">Mumbai, India</span>
+                    </div>
+                </div>
+                
+                <!-- Slider Controls -->
+                <div class="flex justify-center gap-4 mt-8">
+                    <button id="prev-review" class="p-2 rounded-full border border-white/10 hover:bg-brand-accent hover:text-brand-dark transition-colors"><i data-lucide="arrow-left" class="w-4 h-4"></i></button>
+                    <button id="next-review" class="p-2 rounded-full border border-white/10 hover:bg-brand-accent hover:text-brand-dark transition-colors"><i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 bg-brand-dark border-t border-white/5 reveal">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="mb-12 flex justify-between items-end">
+                <h2 class="text-3xl font-display font-bold">Adventure <span class="text-brand-accent">Gallery</span></h2>
+                <a href="https://instagram.com" class="text-sm text-brand-accent hover:underline flex items-center gap-1">View Instagram <i data-lucide="external-link" class="w-3 h-3"></i></a>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1595185906757-b08bc882c589?q=80&w=600&auto=format&fit=crop" alt="Gallery 1" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-700 cursor-pointer">
+                </div>
+                <div class="overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1625902379377-66a943719918?q=80&w=600&auto=format&fit=crop" alt="Gallery 2" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-700 cursor-pointer">
+                </div>
+                <div class="overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1605642914041-9c60010959db?q=80&w=600&auto=format&fit=crop" alt="Gallery 3" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-700 cursor-pointer">
+                </div>
+                <div class="overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1591823907727-4c3111059f1c?q=80&w=600&auto=format&fit=crop" alt="Gallery 4" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-700 cursor-pointer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section id="contact" class="py-24 px-6 lg:px-12 bg-brand-surface reveal">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-4xl font-display font-bold mb-2 uppercase">Get In <span class="text-brand-accent">Touch</span></h2>
+                <p class="text-gray-400 mb-8">Ready to ride? Send us an inquiry or visit our station.</p>
+                
+                <form class="space-y-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="Your Name" class="w-full bg-brand-dark border border-white/10 rounded-xl p-4 text-white focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all">
+                        <input type="tel" placeholder="Phone Number" class="w-full bg-brand-dark border border-white/10 rounded-xl p-4 text-white focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all">
+                    </div>
+                    <input type="email" placeholder="Email Address" class="w-full bg-brand-dark border border-white/10 rounded-xl p-4 text-white focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all">
+                    <select id="bike-select" class="w-full bg-brand-dark border border-white/10 rounded-xl p-4 text-gray-300 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all appearance-none">
+                        <option>Select Bike Model</option>
+                        <option>Royal Enfield Classic 350</option>
+                        <option>Himalayan 411</option>
+                        <option>Scooter</option>
+                        <option>Adventure 390</option>
+                    </select>
+                    <textarea rows="4" placeholder="Message / Travel Dates" class="w-full bg-brand-dark border border-white/10 rounded-xl p-4 text-white focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all"></textarea>
+                    <button class="w-full py-4 bg-brand-accent text-brand-dark font-bold rounded-xl hover:opacity-90 hover:shadow-[0_0_20px_rgba(0,210,255,0.3)] transition-all">Send Inquiry</button>
+                </form>
+
+                <div class="mt-8 flex gap-4">
+                    <a href="tel:+919999999999" class="flex-1 py-4 bg-transparent border border-white/10 rounded-xl flex items-center justify-center gap-3 font-bold hover:bg-white/5 hover:border-brand-accent transition-all group">
+                        <i data-lucide="phone" class="w-5 h-5 text-brand-accent"></i>
+                        Call Us
+                    </a>
+                    <a href="mailto:info@kashmirlion.com" class="flex-1 py-4 bg-transparent border border-white/10 rounded-xl flex items-center justify-center gap-3 font-bold hover:bg-white/5 hover:border-brand-accent transition-all group">
+                        <i data-lucide="mail" class="w-5 h-5 text-brand-accent"></i>
+                        Email
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex flex-col h-full">
+                <!-- Address Box -->
+                <div class="bg-brand-dark p-6 rounded-t-3xl border border-white/10 border-b-0">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-brand-accent/10 p-3 rounded-full text-brand-accent">
+                            <i data-lucide="map-pin" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white text-lg">Visit Our Station</h4>
+                            <p class="text-gray-400 text-sm mt-1">Landmark Azad Petrol Pump Station,<br/>Munawarabad near STP Plant,<br/>Srinagar, Jammu & Kashmir 190001</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Map -->
+                <div class="flex-grow rounded-b-3xl overflow-hidden shadow-2xl relative min-h-[300px] border border-white/10">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3304.607490637184!2d74.808!3d34.085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e18f7c95555555%3A0x0!2sMunawarabad%2C%20Srinagar!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; filter: grayscale(1) contrast(1.2) brightness(0.7);" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="hover:filter-none transition-all duration-700">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-brand-dark border-t border-white/5 relative z-10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <span class="text-xl font-display font-black tracking-tighter uppercase mb-2 block text-white">Kashmir <span class="text-brand-accent">Lion Club</span></span>
+                <p class="text-gray-600 text-sm">Ride the unexpected.</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-500 hover:text-brand-accent hover:scale-125 transition-all"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="#" class="text-gray-500 hover:text-brand-accent hover:scale-125 transition-all"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                <a href="#" class="text-gray-500 hover:text-brand-accent hover:scale-125 transition-all"><i data-lucide="youtube" class="w-5 h-5"></i></a>
+            </div>
+            <p class="text-gray-700 text-xs">© 2024 Kashmir Lion Club. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919999999999" target="_blank" class="fixed bottom-8 right-8 w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:scale-110 hover:shadow-[0_0_30px_rgba(37,211,102,0.6)] transition-all z-[100] group">
+        <i data-lucide="message-circle" class="w-8 h-8 text-white fill-white"></i>
+        <span class="absolute right-full mr-4 bg-white text-black text-xs font-bold py-1 px-3 rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">Chat with us</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
